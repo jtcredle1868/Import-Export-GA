@@ -1,0 +1,1 @@
+{ "name": "ga-chem-trade", "version": "1.0.0", "private": true, "type": "module", "description": "Georgia chemical import-export monitor with live government data and report builder", "engines": { "node": ">=22.21" }, "scripts": { "start": "node --use-env-proxy server.js", "dev": "node --use-env-proxy --watch server.js", "test": "node --test" } }
